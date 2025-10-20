@@ -23,6 +23,11 @@ export const routes: Routes = [
           import('./portfolio/pages/tools-page/tools-page.component')
       },
       {
+        path: 'contact',
+        loadComponent: () =>
+          import('./portfolio/pages/contact-page/contact-page.component')
+      },
+      {
         path: '**',
         redirectTo: 'biography'
       }
