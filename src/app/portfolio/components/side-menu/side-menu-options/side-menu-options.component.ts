@@ -19,19 +19,24 @@ interface MenuOption {
 export class SideMenuOptionsComponent {
   menuOptions: MenuOption[] = [
     {
-      icon:'fa-solid fa-chart-line',
+      icon:'fa-solid fa-star',
       label: 'Acerca de mí',
       route: '/principal/biography'
     },
     {
-      icon:'fa-solid fa-magnifying-glass',
+      icon:'fa-solid fa-paperclip',
       label: 'Proyectos',
       route: '/principal/projects'
     },
     {
-      icon:'fa-solid fa-magnifying-glass',
+      icon:'fa-solid fa-code',
       label: 'Lenguajes y herramientas',
       route: '/principal/tools'
+    },
+    {
+      icon:'fa-solid fa-address-card',
+      label: 'Contacto',
+      route: '/principal/contact'
     }
   ];
  }
